@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
+  <meta name="description"
+    content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
   <title>Contact — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="../index.html">CartoDrone</a>
@@ -27,7 +30,82 @@
 
   <main>
     <h1>Contact</h1>
+    <p class="intro"> Laisser nous votre préocupation en replissant les differents champ de ce formulaire </p>
+    <p class="indication"> Les champs marqués d'un <span aria-hidden="true">*</span><span class="sr-only">
+        asterisque</span> sont obligatoires</p>
 
+    <form id="formulaire-contact" class="formulaire">
+      <div class="champ">
+        <label for="nom"> Nom*</label>
+        <input type="text" id="nom" name="nom">
+        <p class="erreu " id="erreur-nom"> veillez saisir votre nom (2 caractères minimum)</p>
+      </div>
+
+      <div class="champ">
+        <label for="e-mail"> Email*</label>
+        <input type="text" id="e-mail" name="e-mail">
+        <p class="erreur " id="erreur-nom"> veillez saisir une adresse e-mail valide </p>
+      </div>
+
+      <div class="champ">
+        <label for="telephone"> Telephone</label>
+        <input type="tel" id="telephone" name="telephone">
+      </div>
+
+      <div class="champ">
+        <label for="localité"> Localité</label>
+        <input type="text" id="localité" name="localité">
+      </div>
+
+      <div class="champ">
+        <label for="profil"> profil*</label>
+        <select id="profil" name="profil">
+          <option value=""> Choisir un profil</option>
+          <option> Agriculteur </option>
+          <option>Elève</option>
+          <option> Formateur</option>
+          <option>Autre</option>
+          <p class="erreur " id="profil"> veillez choisir votre profil</p>
+        </select>
+      </div>
+
+      <div class="champ">
+        <label for="object de demande "> Objet de demande *</label>
+        <select id="object de demande" name="object de demande ">
+          <option value=""> Choisir une demande </option>
+          <option> Analyse de sol </option>
+          <option>Cartographie par drone</option>
+          <option> conseil de culture </option>
+          <p class="erreur " id="profil"> veillez choisir une demande </p>
+        </select>
+      </div>
+
+
+      <div class="champ">
+        <label for="culture"> Culture*</label>
+        <input type="text" id="culture" name="culture">
+        <p class="erreur " id="profil"> veillez entrer une culture </p>
+      </div>
+
+      <div class="champ">
+        <label for="surface"> surface*</label>
+        <input type="number" id="surface" name="surface">
+        <p class="erreur" id="surface"> veillez entrer votre surface svp </p>
+      </div>
+
+
+      <div class="champ large">
+        <label for="message"> Message*</label>
+        <textarea type="text" id="message" name="message" rows="6"></textarea>
+        <p class="erreur" id="message"> votre message doit contenir au moins 10 caractères</p>
+      </div>
+
+      <div class="champ large">
+        <button type="submit"> Envoyer</button>
+        <p id="Resultat"></p>
+      </div>
+
+    </form>
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
       ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
@@ -37,7 +115,8 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 ·  Evelyne MAMADOU<!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>

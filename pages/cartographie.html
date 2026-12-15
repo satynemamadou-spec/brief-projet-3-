@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="../index.html">CartoDrone</a>
@@ -26,7 +29,58 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <div class="entête">
+      <p> leçon 1 sur 3</p>
+      <h1>Cartographie de la parcelle par drone</h1>
+      <p> Objectif : cartographier une parcelle avec un drone et un GPS , puis sa surface</p>
+    </div>
+
+    <div class="etapes">
+
+      <h2> <strong>3 trois étapes de la mission </strong> </h2>
+      <ul class="etape1">
+        <ol>1-Planification</ol>
+        <li>Délimiter la zone</li>
+        <li>Altitude de vol (souvent 80 à 120 m)</li>
+        <li>Recouvrement des photos </li>
+        <li>Verifier la météo: vent faible , une bonne lumière</li>
+      </ul>
+
+      <ul class="etape2">
+        <ol> 2-collecte </ol>
+        <li>Points GPS aux coins de la parcelle </li>
+        <li>Lancer le vol automatique du drone</li>
+        <li>verifier le nombre photos prises </li>
+      </ul>
+
+      <ul class="etape3 ">
+        <ol> 3-Traitement </ol>
+        <li> Importer les photos dans un logiciel <br> d'assemblage (ex:WebODM)</li>
+        <li>Obtenir la carte de la parcelle (orthophoto)</li>
+        <li>Messurer sur la carte avec QGIS </li>
+      </ul>
+    </div>
+    <div class="">
+    <img>
+    <p> calculer la surface <br> 1 ha = 10 000 m² <br>[SURFACE] m²/10 000 = [SURFACE ] ha </p>
+    <video></video>
+    </div>
+
+    <div>
+  <ul class=" retenir ">
+        <ol> A retenir </ol>
+        <li>Un bon plan de vol donne une bonne carte</li>
+        <li>le GPS situe , le drone photographie</li>
+        <li>la carte donne la surface exacte</li>
+        <li><a href="https://docs.qgis.org/3.44/fr/docs/">lien de document sur QGIS </a> </li>
+      </ul>
+   </div>
+   <div  class=" direction">
+     <a href="fosse.html"> leçon 2: la fosse </a>
+     <a href="../index.html"> ← acceuil </a>
+     </div>
+
+
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
@@ -37,7 +91,8 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Evelyne MAMADOU<!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
