@@ -19,14 +19,65 @@
 
 /* ===== VARIABLES : charte graphique ===== */
 
-
+:root{
+  --vert-trei:#637545;/* couleur entete et pied*/
+  --vert-foncé:#1C3F2B;/*couleur entete des lecons 1 et 3 */
+  --vert-bouton:#0A6833;
+  --marron-foncé:#381C0A;
+  --belge-claire:#EBEBD8;/*couleur du fond*/
+  --jaune-foncé:#DDDDB3;
+  --jaune:#ECE630;
+  --rouge:red;
+--blanc: white;
+}
 /* ===== BASE ===== */
-
+*{
+  box-sizing: border-box;
+}
+body{
+  margin:0;
+  margin:0;
+  background-color: var(--belge-claire);
+  line-height: 1.5;
+}
 
 /* ===== EN-TÊTE ET MENU ===== */
 
 
+.bouton-menu{
+  display: flex;
+  justify-self:right;
+  background-color: var(--vert-trei);
+}
+
+.bouton-menu .haut{
+display: block;
+}
+
+
+.menu-principal{
+display:none;
+position: absolute;
+top: 100%;
+left:0;
+right: 0;
+z-index: 10;
+padding: 0.5rem  1.5rem  1.5rem ;
+background-color:var(--blanc) ;
+}
+.menu-principal.ouvert {
+  display: block;
+}
+.menu-principal a{
+  display: block;
+  padding: 0;
+}
+
+
+
 /* ===== CONTENU ===== */
+
+
 
 
 /* ===== FORMULAIRES ===== */

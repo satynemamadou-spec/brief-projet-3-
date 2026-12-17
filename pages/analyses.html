@@ -10,14 +10,21 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
+  <header class="haut">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav  id = "menu principal " aria-label="Menu principal" aria-label="Menu principal">
+      <ul class="entete" >
+      
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
+        <li><a href="analyses.html">Analyses du sol</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
         <li><a href="a-propos.html">À propos</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -26,7 +33,108 @@
   </header>
 
   <main>
-    <h1>Analyses du sol</h1>
+    <div class="entête">
+      <p> leçon 3 sur 3</p>
+      <h1>Analyses du sol</h1>
+      <p><strong>Objectif</strong>: Comprendre l'analyse d'un échantillon et interpreter les resultats </p>
+    </div>
+<div>
+      <p>La methode d'analyse en 4 etapes </p>
+    <ol class="les etapes">
+      <li>Prélever plusieurs prises , mélangées en un échantillon moyen  </li>
+      <li>Sécher à l'air libre , à l'ombre , puis émietter </li>
+      <li>Tamiser : garder la terre fine inferieur à 2 mm </li>
+      <li> Mesurer : avec un kit ou un laboratoire</li>
+      <li>Prélever un echantillon par horizon </li>
+    </ol>
+    </div>
+
+    <div class="fiches ">
+      <h2>Resultats et interprétation </h2>
+      <article class=" fiche ">
+        <p class="Paramètre"><strong>paramètre</strong> </p>
+        <p>pH</p>
+        <p class="utilité"></p>
+        <p> Acidité du sol , disponibilité des élements </p>
+        <p class="interprétation"> </p>
+        <p>moins de 5,5 : acide ;<br>5,5 à 7 : favorable à la plupart des cultures <br>plus de 7,5 : basique </p>
+        <p> Resultats</p>
+        <p> [VALEUR] → [Interprétation]</p>
+      </article>
+
+     <article class=" fiche ">
+        <p class="Paramètre"><strong>paramètre</strong> </p>
+        <p>AZOTE(N)</p>
+        <p class="utilité"></p>
+        <p>croissance des feuilles et des tiges   </p>
+        <p class="interprétation"> </p>
+        <p>Faible , moyen ou élevé </p>
+        <p> Resultats</p>
+        <p> [VALEUR] → [Interprétation]</p>
+      </article>
+
+     <article class=" fiche ">
+        <p class="Paramètre"><strong>paramètre</strong> </p>
+        <p>Phosphore (P)</p>
+        <p class="utilité"></p>
+        <p>Racines et floraison   </p>
+        <p class="interprétation"> </p>
+        <p>Faible , moyen ou élevé </p>
+        <p> Resultats</p>
+        <p> [VALEUR] → [Interprétation]</p>
+      </article>
+
+
+      <article class=" fiche ">
+        <p class="Paramètre"><strong>paramètre</strong> </p>
+        <p>Potassium (K)</p>
+        <p class="utilité"></p>
+        <p>Resistance et qualité de la récolte    </p>
+        <p class="interprétation"> </p>
+        <p>Faible , moyen ou élevé </p>
+        <p> Resultats</p>
+        <p> [VALEUR] → [Interprétation]</p>
+      </article>
+
+
+      <article class=" fiche ">
+        <p class="Paramètre"><strong>paramètre</strong> </p>
+        <p>Paramètre</p>
+        <p class="utilité"></p>
+        <p> fertilité , réserve d'eau  </p>
+        <p class="interprétation"> </p>
+        <p>Faible , moyen ou élevé </p>
+        <p> Resultats</p>
+        <p> [VALEUR] → [Interprétation]</p>
+      </article>
+
+     </div>
+
+    <div class="video">
+      <video controls>
+
+      </video>
+    </div>
+    <div class="retenir ">
+      
+      <ul>
+        <ol> A retenir </ol>
+        <li>Un seul échantillon ne suffit pas    </li>
+        <li> le pH commande les autres éléments</li>
+        <li>Comparer aux besoins de la culture permet de dire quoi ajouter  </li>
+        <li><a href=" https://www.agro-league.com/analyse-de-sol">lien de document sur l'analyse du sol</a> </li>
+      </ul>
+    </div>
+    <div  class=" direction">
+     <a href="recommandation.html"> Recommandation </a>
+     <a href="../index.html"> ← acceuil </a>
+     </div>
+
+       
+
+
+
+
 
     <!-- TODO :
       Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
@@ -37,7 +145,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p class="pieds">CartoDrone · Brief 3 · Décembre 2026 ·Evelyne MAMADOU <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
 </html>

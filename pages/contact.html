@@ -13,17 +13,24 @@
 </head>
 
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
+    <header class="haut">
+    
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav  id = "menu principal " aria-label="Menu principal" aria-label="Menu principal">
+      <ul class="entete" >
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
         <li><a href="analyses.html">Analyses du sol</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
         <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href= "contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -104,8 +111,8 @@
         <button type="submit"> Envoyer</button>
         <p id="Resultat"></p>
       </div>
-
     </form>
+     <a href="../index.html"> ← acceuil </a>
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
       ajoutez des champs utiles aux visiteurs (profil, objet de la demande,
@@ -115,7 +122,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 ·  Evelyne MAMADOU<!-- TODO : votre prénom et votre nom --></p>
+    <p class="pieds">CartoDrone · Brief 3 · Décembre 2026 ·  Evelyne MAMADOU<!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
 

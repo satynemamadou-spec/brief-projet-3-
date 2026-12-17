@@ -13,10 +13,18 @@
 </head>
 
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
+  <header >
+    <div class="haut">
+      <a class="logo"href="index.html">CartoDrone</a>
+    <button  class=" bouton-menu" type="button" aria-label="ouvrir le menu" aria-expanded="flase" aria-controls="menu-principal">
+      <img src="images/more.png" width="25" height="25">
+    </button>
+      </div>
+
+
+    
+    <nav  id = "menu-principal "  class="menu-principal" aria-label="Menu principal" aria-label="Menu principal">
+      <ul >
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
         <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -36,7 +44,7 @@
     <div class="photosA">
       <img src="images/page d'Accueil.jpeg" alt=" carte" width="412" height="242 ">
       <p>commencer la leçon </p>
-      <p> votre parcours en trois leçons </p>
+      <h2> votre parcours en trois leçons </h2>
     </div>
     <div class="leçon">
      <img src="images/drone et gps.webp" alt="carte et gps" width="412" height="242">

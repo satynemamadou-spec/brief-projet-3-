@@ -13,12 +13,19 @@
 </head>
 
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
+  <header class="haut">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav  id = "menu principal " aria-label="Menu principal" aria-label="Menu principal">
+      <ul class="entete" >
+        
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
+        <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
         <li><a href="analyses.html">Analyses du sol</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
@@ -63,7 +70,7 @@
     <div class="">
     <img>
     <p> calculer la surface <br> 1 ha = 10 000 m² <br>[SURFACE] m²/10 000 = [SURFACE ] ha </p>
-    <video></video>
+    <video controls width="200px" height="300px" src="../videos/drone parcelle.mp4" type="video" alt="video drone"></video>
     </div>
 
     <div>
@@ -91,7 +98,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · Evelyne MAMADOU<!-- TODO : votre prénom et votre nom --></p>
+    <p class="pieds">CartoDrone · Brief 3 · Décembre 2026 · Evelyne MAMADOU<!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
 

@@ -20,6 +20,32 @@
 
 // ===== MENU =====
 
+const boutonMenu=document.querySelector(".bouton-menu");
+const menuPrincipal=document.querySelector("#menu-principal");
+ if(boutonMenu && menuPrincipal){
+  boutonMenu.addEventListener("click",() =>{
+ const estOuvert=menuPrincipal.classList.toggle('ouvert');
+boutonMenu.setAttribute('arial-expanded', String(estOuvert))
+boutonMenu.setAttribute('aria-label', estOuvert ? "fermer le menu" : "ouvrir le menu" )
+  })
+ }
+  
+ 
+
+
+
+
+
+
+
+
+/*const burger = document.querySelector(".burger");
+co menu = document.getElementById("menu-principal");
+
+burger.addEventListener("click", function () {
+  const estOuvert = menu.classList.toggle("ouvert");
+  burger.setAttribute("aria-expanded", estOuvert);
+});*/
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,24 +10,80 @@
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
+  <header class="haut">
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav  id = "menu principal " aria-label="Menu principal" aria-label="Menu principal">
+      <ul class="entete" >
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
         <li><a href="analyses.html">Analyses du sol</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>À propos</h1>
+    <div class="entête">
+      <h1>Derrière CartoDrone , c'est une étudiante qui lit la terre </h1>
+      <p>Je suis Evelyne MAMADOU , passionée de la composition et la structure des sols qui grâce à elle
+        permet une agriculture favorable ou pas d'ou : </p>
+      <ul class="competences">
+        <li class="competence cartographie">Cartographie</li>
+        <li class="competence pedologique"> Pedologique</li>
+        <li class="competences agronomie">Agronomie</li>
+      </ul>
+    </div>
+    <div class="presentation ">
+      <img src="../images/moi.jpeg" alt="l'expert" width="347" height="214">
+      <h2> Le contexte du projet </h2>
+      <p class="contexte"><strong>Ma formation :</strong> c'est une formation en Agritech de 2 ans à la Digital farming
+        school <br><strong>cours de pedologie:</strong> ce site sert de support pour apprendre à cartographier , creuser
+        et analyser un sol </p>
+    </div>
+    <div class=" autres ">
+      <h3> partenaires du terrain</h3>
+      <img src="../images/home.png" width=" 31" height="31">
+      <p>: DFS et INPHB</p>
+      <img src="../images/two-male-users-symbol-of-interface.png" width="45" height="45">
+      <p>Encadreur et formateur :M. GOLIBI et M.TOURE (pedologie et agronomie),M.BAKAYOGO Mohamed(tech)</p>
+      <img src="../images/private.png" width=" 31" height="31">
+      <p>Structure partenaire: INPHB </p>
+    </div>
+   
+
+    <div class="sources">
+      <ul>
+        <ol><strong>Sources des données</strong> </ol>
+        <li>Relevés GPS [garmin , 2026/12/13]</li>
+        <li>Vol de drone []</li>
+        <li>Analyses de sol []</li>
+        <li>Documents consultés []</li>
+      </ul>
+
+      <ul class="credits ">
+        <ol><strong>Credits photos et images </strong> </ol>
+        <li>photos:[DIBY ebeneser ,TOMEDE ruth , ABO josué]</li>
+        <li>capsules vidéo:[ DIBY ebeneser ,TOMEDE ruth , ABO josué]</li>
+      </ul>
+    </div>
+
+     <div  class=" direction">
+      <p>Une question sur le projet ? <br>Ecrivez-nous </p>
+     <a href="contact.html"> Contact →  </a>
+     <a href="../index.html"> ← acceuil </a>
+     </div>
+
 
     <!-- TODO :
       Présentez-vous, le contexte du projet (formation, cours de pédologie),
@@ -36,7 +93,9 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p class="pieds">CartoDrone · Brief 3 · Décembre 2026 · Evelyne MAMADOU <!-- TODO : votre prénom et votre nom -->
+    </p>
   </footer>
 </body>
+
 </html>

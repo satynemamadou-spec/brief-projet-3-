@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
+  <meta name="description"
+    content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
   <title>Fosse pédologique — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
+  <header class="haut">
+    
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    
+    <nav  id = "menu principal " aria-label="Menu principal" aria-label="Menu principal">
+      <ul class="entete" >
+    
+        <li><a href="../index.html" aria-current="page">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
+        <li><a href="fosse.html">Fosse pédologique</a></li>
         <li><a href="analyses.html">Analyses du sol</a></li>
         <li><a href="recommandation.html">Recommandation</a></li>
         <li><a href="a-propos.html">À propos</a></li>
@@ -28,12 +39,97 @@
   <main>
     <div class="entête">
       <p> leçon 2 sur 3</p>
-       <h1>La fosse pédologique</h1>
-      <p> Objectif:creuser une fosse , reconnaître les horizons et décrire sa structure </p>
+      <h1>La fosse pédologique</h1>
+      <p><strong>Objectif</strong>:creuser une fosse , reconnaître les horizons et décrire sa structure </p>
+    </div>
+    <div>
       <h2> le profil du sol </h2>
       <img=>
+    </div>
 
-   
+    <div >
+    <p>Les étapes de la fosse </p>
+    <ol class="les etapes">
+      <li>Choisir un endroit representatif de la parcelle </li>
+      <li>Creuser une fosse d'environ 1m de large et 120m de profondeur</li>
+      <li>Netoyer une paroi éclairée </li>
+      <li>Decrire chaque horizon </li>
+      <li>Prélever un echantillon par horizon </li>
+    </ol>
+    </div>
+
+    <div class="fiches ">
+      <h3>Que décrire dans chaque horizon?</h3>
+
+      <article class=" fiche ">
+        <p class="critère"><strong>Critère</strong> </p>
+        <p>Epaiseur</p>
+        <p class="observation">Comment l'observer </p>
+        <p> Messurer avec un ruban mètre </p>
+        <p class="votre fosse"> </p>
+        <p> [epaisseur]</p>
+      </article>
+
+
+      <article class=" fiche ">
+        <p class="critère"><strong>Critère</strong> </p>
+        <p>Structure </p>
+        <p class="observation">Comment l'observer </p>
+        <p> Observer comment la terre s'agrège : grumeaux , block, particules isolées </p>
+        <p class="votre fosse"> </p>
+        <p> [structure]</p>
+      </article>
+
+      <article class=" fiche ">
+        <p class="critère"><strong>Critère</strong> </p>
+        <p>Couleur </p>
+        <p class="observation">Comment l'observer </p>
+        <p>Comparer la couleur de chaque echantillon prélevé par horizon avec le carnet de Munsell </p>
+        <p class="votre fosse"> </p>
+        <p> [couleur]</p>
+      </article>
+
+      <article class=" fiche ">
+        <p class="critère"><strong>Critère</strong> </p>
+        <p>Texture </p>
+        <p class="observation">Comment l'observer </p>
+        <p>Malaxer une pincée humide : sableux limoneux ou argileux </p>
+        <p class="votre fosse"> </p>
+        <p> [Texture]</p>
+      </article>
+
+      <article class=" fiche ">
+        <p class="critère"><strong>Critère</strong> </p>
+        <p> Racines </p>
+        <p class="observation">Comment l'observer </p>
+        <p> Reperer leur quantité et leur profondeur</p>
+        <p class="votre fosse"> </p>
+        <p> [Racines]</p>
+      </article>
+    </div>
+
+    <div class="video">
+      <video controls>
+
+      </video>
+    </div>
+    <div class="retenir ">
+      
+      <ul>
+        <ol> A retenir </ol>
+        <li>Chaque horizon a son rôle pour la plante </li>
+        <li>l'horizon A est le fertile </li>
+        <li> La texture et la structure disent si l'eau et les racine circulent bien</li>
+        <li><a href=" https://www.afes.fr/ressources/lhorizon-en-pedologie-naissance-du-concept-dans-le-monde-et-son-evolution-en-france/">lien de document la fosse pédologique </a> </li>
+      </ul>
+    </div>
+    <div  class=" direction">
+     <a href="analyses.html"> leçon 3:Analyses du sol </a>
+     <a href="../index.html"> ← acceuil </a>
+     </div>
+
+
+
     <!-- TODO :
       Expliquez comment réaliser une fosse pédologique et décrivez les horizons
       observés (profondeur, couleur, texture, structure, racines), avec vos photos,
@@ -43,7 +139,8 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p class="pieds">CartoDrone · Brief 3 · Décembre 2026 · Evelyne MAMADOU <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
